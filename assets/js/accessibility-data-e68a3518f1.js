@@ -1,0 +1,1 @@
+window.MOBI_WALK={"elephant":"assets/img/c588491842.webp","shoe-red":"assets/img/2b0af8fcb1.webp","hand-red":"assets/img/011766bd27.webp"}
